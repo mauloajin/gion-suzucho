@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=10378139515765950765",
+    "method": "親によるGoogleマップ公開表示の直接確認",
+    "csvName": "祇園生姜餃子鈴兆｜京都・祇園四条 居酒屋",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-03:00",
+      "月曜日の営業時間": "18:00-24:00",
+      "火曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "水曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "木曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "金曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "土曜日の営業時間": "00:00-03:00, 18:00-24:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://tabelog.com/kyoto/A2601/A260301/26040369/",
+    "https://tabelog.com/kyoto/A2601/A260301/26040369/dtlmenu/",
+    "https://www.google.com/maps?cid=10378139515765950765"
+  ],
+  "photoSource": {
+    "folder": "1L_x9fbd6o3uAk-t-1cQ1DvB0SeWg79V-",
+    "hero": {
+      "driveId": "1MVht-YDMt5-HzJvtl8k78Yfyj8w_VGn6",
+      "title": "LINE_ALBUM_餃子　鈴兆_260629_6.jpg",
+      "width": 1280,
+      "height": 1280
+    },
+    "detail": {
+      "driveId": "1huQvW_RgMsCqIptmP7sc5PwkKhz6c36F",
+      "title": "LINE_ALBUM_餃子　鈴兆_260629_7.jpg",
+      "width": 1108,
+      "height": 1477
+    }
+  },
+  "omissions": [
+    "食べログ料理ページは2024/7更新のため商品価格は掲載せず、確認済み品名のみ採用。",
+    "Instagramは食べログ店舗公式アカウントリンクで同一性確認。プロフィール直接表示は親側で確認要。",
+    "Google Maps公開名・公開NAPを確認。通常営業時間はGoogle最新CSVを優先し、公式・投稿の旧時刻はサイト本文から除外。祝日・臨時変更は予約時確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
